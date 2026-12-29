@@ -1,4 +1,4 @@
-<img src="assets/banner-samurai.svg" alt="Firus Hanov. Salesforce developer, AI builder and author in Austin, Texas. Ink painting of a samurai in front of a full moon." width="100%">
+<img src="assets/samurai-dark.webp" alt="Firus Hanov. Salesforce developer, AI builder and author in Austin, Texas. Ink painting of a samurai in front of a full moon." width="100%">
 
 Hi, I'm Firus. I've been building on Salesforce for 8+ years, and these days I spend a lot of my time building AI agents too. I run [ApexSensei](https://www.apexsensei.com), and I wrote [*Learning Apex*](https://www.amazon.com/dp/B0GF92PH3L) and [*Learning LWC*](https://www.amazon.com/dp/B0HKGYP52T).
 
