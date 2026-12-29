@@ -4,6 +4,8 @@ Hi, I'm Firus. I've been building on Salesforce for 8+ years, and these days I s
 
 In July 2026 I won first place at the Elastic + Apify AI Agent Hack Night in Austin with [Deadstock](https://github.com/firushanov/Deadstock), which I built solo.
 
+I'm a Salesforce Certified Platform Developer I, Platform App Builder and OmniStudio Consultant.
+
 ### Live products
 
 | Product | What it does |
@@ -19,16 +21,6 @@ In July 2026 I won first place at the Elastic + Apify AI Agent Hack Night in Aus
 | **Red Hat Live Data track** and **Most Commercializable** | [Complisto](https://complisto.com) (team) | NVIDIA x AITX Claw Agent Hackathon |
 | **2nd place**, Most Commercializable track | [BaseAR](https://github.com/nikitaroz/base-ar) (team) | Base Power x AITX Talent Hackathon |
 | **4th place**, Distinguished Finalist | [Signal](https://github.com/firushanov/signal-trafficking-awareness) | Call for Code AI: United Against Trafficking |
-
-### Code you can read
-
-| Project | What it does | Built with |
-|---|---|---|
-| **[Deadstock](https://github.com/firushanov/Deadstock)** ([demo](https://deadstock.hanovconsulting.com)) | Finds recalled products that are still for sale online. | TypeScript, Elasticsearch, Apify |
-| **[Signal](https://github.com/firushanov/signal-trafficking-awareness)** | A 2026 prototype built to help anti-trafficking teams decide what to teach the public next, with a source for every claim. | TypeScript, Claude |
-| **[AI Front Desk](https://github.com/firushanov/AIFrontDesk)** | Turns a customer's phone call into a booked appointment. | JavaScript, React, OpenAI |
-| **[CursorParty](https://github.com/firushanov/CursorParty)** | A shared room where a team runs Cursor agents together. Built by a team of four. | TypeScript, Cursor SDK |
-| **[Learning LWC](https://github.com/firushanov/learning-lwc)** | All the code from my book, plus a component you can deploy. | LWC, Apex, Jest |
 
 ### Find me
 
