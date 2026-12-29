@@ -3,7 +3,7 @@
   <img src="assets/banner-light.svg" alt="Firus Hanov. Salesforce developer, AI builder and author in Austin, Texas." width="100%">
 </picture>
 
-Hi, I'm Firus. I've been building on Salesforce for 8+ years, and these days I spend a lot of my time building AI agents too. I run [Hanov Consulting](https://www.hanovconsulting.com), and I wrote [*Learning Apex*](https://www.amazon.com/dp/B0GF92PH3L) and [*Learning LWC*](https://www.amazon.com/dp/B0HKGYP52T).
+Hi, I'm Firus. I've been building on Salesforce for 8+ years, and these days I spend a lot of my time building AI agents too. I run [ApexSensei](https://www.apexsensei.com), and I wrote [*Learning Apex*](https://www.amazon.com/dp/B0GF92PH3L) and [*Learning LWC*](https://www.amazon.com/dp/B0HKGYP52T).
 
 In July 2026 I won first place at the Elastic + Apify AI Agent Hack Night in Austin with [Deadstock](https://github.com/firushanov/Deadstock), which I built solo.
 
@@ -35,4 +35,4 @@ In July 2026 I won first place at the Elastic + Apify AI Agent Hack Night in Aus
 
 ### Find me
 
-[LinkedIn](https://www.linkedin.com/in/firushanov/) · [Instagram](https://www.instagram.com/firus.hanov/) · [Medium](https://medium.com/@hanovconsulting) · [firus@hanovconsulting.com](mailto:firus@hanovconsulting.com)
+[LinkedIn](https://www.linkedin.com/in/firushanov/) · [Instagram](https://www.instagram.com/firus.hanov/) · [Medium](https://medium.com/@hanovconsulting) · [Email](mailto:firus@hanovconsulting.com)
