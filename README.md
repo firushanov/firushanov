@@ -1,6 +1,6 @@
 <img src="assets/samurai-golden-moon.webp" alt="Firus Hanov. Salesforce developer, AI builder and author in Austin, Texas. A white samurai in front of a golden moon draws his sword and cuts the name in half." width="100%">
 
-Hi, I'm Firus. I've been building on Salesforce for 8+ years, and these days I spend a lot of my time building AI agents too. I run [ApexSensei](https://www.apexsensei.com), and I wrote [*Learning Apex*](https://www.amazon.com/dp/B0GF92PH3L) and [*Learning LWC*](https://www.amazon.com/dp/B0HKGYP52T).
+Hi, I'm Firus, an AI and Salesforce engineer. I run [ApexSensei](https://www.apexsensei.com), and I wrote [*Learning Apex*](https://www.amazon.com/dp/B0GF92PH3L) and [*Learning LWC*](https://www.amazon.com/dp/B0HKGYP52T).
 
 In July 2026 I won first place at the Elastic + Apify AI Agent Hack Night in Austin with [Deadstock](https://github.com/firushanov/Deadstock), which I built solo.
 
